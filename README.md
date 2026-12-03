@@ -41,7 +41,10 @@
 | Более 10 запросов за 10 минут | Ограничить |
 
 ## Проверка качества
-JS: node --check assets/app.js. PHP: php -l wordpress-plugin/secureform-validator.php. PHP endpoint требует действующий WordPress и не может быть проверен на GitHub Pages.
+- JS: node --check assets/app.js.
+- PHP: php -l wordpress-plugin/secureform-validator.php.
+- Автоматизированная проверка серверных правил со stub WordPress API: php tests/validation-harness.php (6 базовых сценариев).
+- Для реального интеграционного теста endpoint требуется действующий WordPress. Harness проверяет PHP-логику, но не заменяет запуск в CMS.
 
 ## Критерии лекции
 Понимание валидации — 15; правила полей — 25; клиентская/серверная проверка — 25; тестирование — 25; документирование — 10. Итоговую оценку выставляет преподаватель после проверки на учебном WordPress стенде.
