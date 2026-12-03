@@ -22,8 +22,8 @@
 Откройте index.html в браузере или GitHub Pages. В статическом режиме доступны интерфейс и клиентская проверка. **GitHub Pages не исполняет PHP**, поэтому серверная проверка в этом режиме не выполняется.
 
 ## Подключение настоящей серверной проверки
-1. Создайте папку wp-content/plugins/secureform-validator/.
-2. Поместите туда secureform-validator.php, а также подпапку assets с app.js и style.css (скопируйте их из корневой папки assets/).
+1. Скопируйте содержимое папки wordpress-plugin целиком в wp-content/plugins/secureform-validator/.
+2. Убедитесь, что внутри находятся secureform-validator.php и папка assets с app.js и style.css.
 3. Активируйте плагин в WordPress.
 4. Добавьте на страницу шорткод [secureform].
 5. Отправьте тестовые значения. Endpoint: /wp-json/secureform/v1/submit.
