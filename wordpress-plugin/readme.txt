@@ -9,10 +9,9 @@ License: GPLv2 or later
 Учебный плагин для демонстрации клиентской и серверной валидации формы.
 
 == Установка ==
-1. Скопируйте папку secureform-validator в wp-content/plugins/.
-2. Скопируйте assets/style.css и assets/app.js из корня проекта в папку плагина assets/.
-3. Активируйте плагин в админ-панели WordPress → Плагины.
-4. Создайте страницу и добавьте шорткод [secureform].
+1. Скопируйте содержимое этой папки (secureform-validator.php и папку assets/) в wp-content/plugins/secureform-validator/.
+2. Активируйте плагин в админ-панели WordPress → Плагины.
+3. Создайте страницу и добавьте шорткод [secureform].
 
 == Правила ==
 Имя: обязательный текст 2–60 символов.
